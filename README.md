@@ -8,3 +8,4 @@ To apply custom themes in HOS: ( As a non - rooted user)
 This procedure can permanently apply a custom theme on HOS 1. 
 
 Make sure Shizuku service is enabled. 
+NOTE: There maybe a bg procees that may not work. 
